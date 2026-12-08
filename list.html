@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latihan 2 List HTML Coding Camp</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+        @theme {
+            --font-sans: "Segoe UI", system-ui, sans-serif;
+        }
+    </style>
+</head>
+<body class="min-h-screen bg-gradient-to-br from-indigo-900 via-purple-800 to-pink-700 bg-fixed font-sans text-white flex items-center justify-center p-6">
+
+    <main class="w-full max-w-2xl space-y-8">
+
+        <!-- Unordered List -->
+        <section class="backdrop-blur-xl bg-white/10 border border-white/20 rounded-3xl p-8 shadow-2xl shadow-black/30">
+            <h2 class="text-2xl font-bold mb-6 tracking-wide">Unorder List (ul)</h2>
+            <ul class="space-y-3 text-lg">
+                <li class="backdrop-blur-md bg-white/5 border border-white/10 rounded-2xl px-5 py-3 shadow-lg shadow-black/20 hover:bg-white/15 transition-colors">Mangga</li>
+                <li class="backdrop-blur-md bg-white/5 border border-white/10 rounded-2xl px-5 py-3 shadow-lg shadow-black/20 hover:bg-white/15 transition-colors">Pisang</li>
+                <li class="backdrop-blur-md bg-white/5 border border-white/10 rounded-2xl px-5 py-3 shadow-lg shadow-black/20 hover:bg-white/15 transition-colors">Jambu</li>
+            </ul>
+        </section>
+
+        <!-- Ordered List -->
+        <section class="backdrop-blur-xl bg-white/10 border border-white/20 rounded-3xl p-8 shadow-2xl shadow-black/30">
+            <h2 class="text-2xl font-bold mb-6 tracking-wide">Order List (ol)</h2>
+            <ol class="space-y-3 text-lg list-decimal list-inside marker:font-bold marker:text-white/70">
+                <li class="backdrop-blur-md bg-white/5 border border-white/10 rounded-2xl px-5 py-3 shadow-lg shadow-black/20 hover:bg-white/15 transition-colors">Mangga</li>
+                <li class="backdrop-blur-md bg-white/5 border border-white/10 rounded-2xl px-5 py-3 shadow-lg shadow-black/20 hover:bg-white/15 transition-colors">Pisang</li>
+                <li class="backdrop-blur-md bg-white/5 border border-white/10 rounded-2xl px-5 py-3 shadow-lg shadow-black/20 hover:bg-white/15 transition-colors">Jambu</li>
+            </ol>
+        </section>
+
+    </main>
+
+</body>
+</html>
